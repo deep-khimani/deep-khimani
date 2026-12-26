@@ -5,7 +5,7 @@
 
 <br>
 
-I'm a software engineer at **Azista Aerospace** in Hyderabad, where I build PyQt6 interfaces for satellite ground systems. My own projects are in applied machine learning: question answering over documents, computer vision that runs without a GPU, and prediction models tested on data they haven't seen.
+I'm a software engineer at Aerospace company in Hyderabad, where I build PyQt6 interfaces for satellite ground systems. My own projects are in applied machine learning: question answering over documents, computer vision that runs without a GPU, and prediction models tested on data they haven't seen.
 
 I hold a B.Tech in Robotics and Automation from Symbiosis Institute of Technology, Pune. You can reach me at [deepkhimani@gmail.com](mailto:deepkhimani@gmail.com).
 <!-- LinkedIn: replace the last sentence above with
